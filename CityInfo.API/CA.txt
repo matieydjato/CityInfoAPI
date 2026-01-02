@@ -1,0 +1,31 @@
+src/
+├── application/          # Application layer (use cases)
+│   ├── use-cases/
+│   ├── dtos/             # Data Transfer Objects
+│   ├── mappers/          # DTO <=> Entity Mappers
+│   └── services/         # Domain services
+├── domain/               # Domain layer
+│   ├── entities/         # Core business objects
+│   ├── value-objects/    # Value Objects
+│   ├── repositories/     # Interfaces for repositories
+│   └── exceptions/       # Domain-specific exceptions
+├── infrastructure/       # Infrastructure layer
+│   ├── database/         # Database config and implementation
+│   ├── repositories/     # Repository implementations
+│   ├── http/             # Express (or other HTTP framework) setup
+│   ├── logger/           # Logging service
+│   ├── middlewares/      # HTTP middlewares
+│   ├── config/           # Environment configuration
+│   ├── services/         # External service implementations
+│   └── utils/            # Utility functions
+├── interfaces/           # Interface adapters
+│   ├── controllers/      # API controllers
+│   ├── routes/           # API routes
+│   └── graphql/          # GraphQL resolvers (if applicable)
+├── tests/                # Tests
+│   ├── unit/             # Unit tests for each layer
+│   └── integration/      # Integration tests
+├── shared/               # Shared modules and utilities
+│   ├── types/            # Common TypeScript types
+│   └── constants/        # Constants
+└── main.ts  

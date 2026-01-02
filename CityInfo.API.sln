@@ -1,0 +1,25 @@
+﻿
+Microsoft Visual Studio Solution File, Format Version 12.00
+# Visual Studio Version 17
+VisualStudioVersion = 17.11.35222.181
+MinimumVisualStudioVersion = 10.0.40219.1
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "CityInfo.API", "CityInfo.API\CityInfo.API.csproj", "{7DCF6C31-11F3-46F5-81D0-0C5DED6A68BD}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|Any CPU = Debug|Any CPU
+		Release|Any CPU = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{7DCF6C31-11F3-46F5-81D0-0C5DED6A68BD}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{7DCF6C31-11F3-46F5-81D0-0C5DED6A68BD}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{7DCF6C31-11F3-46F5-81D0-0C5DED6A68BD}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{7DCF6C31-11F3-46F5-81D0-0C5DED6A68BD}.Release|Any CPU.Build.0 = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(SolutionProperties) = preSolution
+		HideSolutionNode = FALSE
+	EndGlobalSection
+	GlobalSection(ExtensibilityGlobals) = postSolution
+		SolutionGuid = {EB4E5B27-59C4-4FCC-89C4-909C4C5EFE57}
+	EndGlobalSection
+EndGlobal

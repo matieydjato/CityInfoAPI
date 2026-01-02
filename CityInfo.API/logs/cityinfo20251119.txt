@@ -1,0 +1,422 @@
+2025-11-19 01:02:45.437 +00:00 [DBG] An 'IServiceProvider' was created for internal use by Entity Framework.
+2025-11-19 01:02:46.104 +00:00 [DBG] Entity Framework Core 8.0.1 initialized 'CityInfoContext' using provider 'Microsoft.EntityFrameworkCore.Sqlite:8.0.1' with options: None
+2025-11-19 01:02:46.937 +00:00 [DBG] 'CityInfoContext' disposed.
+2025-11-19 01:12:47.338 +00:00 [DBG] An 'IServiceProvider' was created for internal use by Entity Framework.
+2025-11-19 01:12:47.746 +00:00 [DBG] Entity Framework Core 8.0.1 initialized 'CityInfoContext' using provider 'Microsoft.EntityFrameworkCore.Sqlite:8.0.1' with options: None
+2025-11-19 01:12:47.764 +00:00 [DBG] Creating DbConnection.
+2025-11-19 01:12:47.775 +00:00 [DBG] Created DbConnection. (10ms).
+2025-11-19 01:12:47.778 +00:00 [DBG] Migrating using database 'main' on server 'CityInfo.db'.
+2025-11-19 01:12:47.783 +00:00 [DBG] Creating DbConnection.
+2025-11-19 01:12:47.786 +00:00 [DBG] Created DbConnection. (2ms).
+2025-11-19 01:12:47.788 +00:00 [DBG] Opening connection to database 'main' on server 'CityInfo.db'.
+2025-11-19 01:12:47.806 +00:00 [DBG] An error occurred using the connection to database 'main' on server 'CityInfo.db'.
+2025-11-19 01:12:47.807 +00:00 [DBG] Disposing connection to database 'main' on server 'CityInfo.db'.
+2025-11-19 01:12:47.811 +00:00 [DBG] Disposed connection to database 'main' on server 'CityInfo.db' (0ms).
+2025-11-19 01:12:47.811 +00:00 [DBG] Creating DbConnection.
+2025-11-19 01:12:47.812 +00:00 [DBG] Created DbConnection. (0ms).
+2025-11-19 01:12:47.812 +00:00 [DBG] Opening connection to database 'main' on server 'CityInfo.db'.
+2025-11-19 01:12:47.812 +00:00 [DBG] An error occurred using the connection to database 'main' on server 'CityInfo.db'.
+2025-11-19 01:12:47.812 +00:00 [DBG] Disposing connection to database 'main' on server 'CityInfo.db'.
+2025-11-19 01:12:47.812 +00:00 [DBG] Disposed connection to database 'main' on server 'CityInfo.db' (0ms).
+2025-11-19 01:12:47.813 +00:00 [DBG] Opening connection to database 'main' on server 'CityInfo.db'.
+2025-11-19 01:12:47.827 +00:00 [DBG] Opened connection to database 'main' on server 'C:\Users\LENOVO\Dev\Pluralsight\CityInfo.API\CityInfo.API\CityInfo.db'.
+2025-11-19 01:12:47.836 +00:00 [DBG] Creating DbCommand for 'ExecuteNonQuery'.
+2025-11-19 01:12:47.842 +00:00 [DBG] Created DbCommand for 'ExecuteNonQuery' (5ms).
+2025-11-19 01:12:47.843 +00:00 [DBG] Initialized DbCommand for 'ExecuteNonQuery' (9ms).
+2025-11-19 01:12:47.850 +00:00 [DBG] Executing DbCommand [Parameters=[], CommandType='"Text"', CommandTimeout='30']
+PRAGMA journal_mode = 'wal';
+2025-11-19 01:12:47.879 +00:00 [INF] Executed DbCommand (28ms) [Parameters=[], CommandType='"Text"', CommandTimeout='30']
+PRAGMA journal_mode = 'wal';
+2025-11-19 01:12:47.881 +00:00 [DBG] Closing connection to database 'main' on server 'C:\Users\LENOVO\Dev\Pluralsight\CityInfo.API\CityInfo.API\CityInfo.db'.
+2025-11-19 01:12:47.883 +00:00 [DBG] Closed connection to database 'main' on server 'CityInfo.db' (2ms).
+2025-11-19 01:12:47.947 +00:00 [DBG] Creating DbCommand for 'ExecuteNonQuery'.
+2025-11-19 01:12:47.948 +00:00 [DBG] Created DbCommand for 'ExecuteNonQuery' (0ms).
+2025-11-19 01:12:47.948 +00:00 [DBG] Initialized DbCommand for 'ExecuteNonQuery' (0ms).
+2025-11-19 01:12:47.948 +00:00 [DBG] Opening connection to database 'main' on server 'CityInfo.db'.
+2025-11-19 01:12:47.948 +00:00 [DBG] Opened connection to database 'main' on server 'C:\Users\LENOVO\Dev\Pluralsight\CityInfo.API\CityInfo.API\CityInfo.db'.
+2025-11-19 01:12:47.948 +00:00 [DBG] Executing DbCommand [Parameters=[], CommandType='"Text"', CommandTimeout='30']
+CREATE TABLE "__EFMigrationsHistory" (
+    "MigrationId" TEXT NOT NULL CONSTRAINT "PK___EFMigrationsHistory" PRIMARY KEY,
+    "ProductVersion" TEXT NOT NULL
+);
+2025-11-19 01:12:47.956 +00:00 [INF] Executed DbCommand (8ms) [Parameters=[], CommandType='"Text"', CommandTimeout='30']
+CREATE TABLE "__EFMigrationsHistory" (
+    "MigrationId" TEXT NOT NULL CONSTRAINT "PK___EFMigrationsHistory" PRIMARY KEY,
+    "ProductVersion" TEXT NOT NULL
+);
+2025-11-19 01:12:47.956 +00:00 [DBG] Closing connection to database 'main' on server 'C:\Users\LENOVO\Dev\Pluralsight\CityInfo.API\CityInfo.API\CityInfo.db'.
+2025-11-19 01:12:47.956 +00:00 [DBG] Closed connection to database 'main' on server 'CityInfo.db' (0ms).
+2025-11-19 01:12:47.957 +00:00 [DBG] Creating DbConnection.
+2025-11-19 01:12:47.957 +00:00 [DBG] Created DbConnection. (0ms).
+2025-11-19 01:12:47.957 +00:00 [DBG] Opening connection to database 'main' on server 'CityInfo.db'.
+2025-11-19 01:12:47.958 +00:00 [DBG] Opened connection to database 'main' on server 'C:\Users\LENOVO\Dev\Pluralsight\CityInfo.API\CityInfo.API\CityInfo.db'.
+2025-11-19 01:12:47.960 +00:00 [DBG] Disposing connection to database 'main' on server 'CityInfo.db'.
+2025-11-19 01:12:47.960 +00:00 [DBG] Disposed connection to database 'main' on server 'CityInfo.db' (0ms).
+2025-11-19 01:12:47.962 +00:00 [DBG] Creating DbCommand for 'ExecuteScalar'.
+2025-11-19 01:12:47.962 +00:00 [DBG] Created DbCommand for 'ExecuteScalar' (0ms).
+2025-11-19 01:12:47.962 +00:00 [DBG] Initialized DbCommand for 'ExecuteScalar' (0ms).
+2025-11-19 01:12:47.962 +00:00 [DBG] Opening connection to database 'main' on server 'CityInfo.db'.
+2025-11-19 01:12:47.962 +00:00 [DBG] Opened connection to database 'main' on server 'C:\Users\LENOVO\Dev\Pluralsight\CityInfo.API\CityInfo.API\CityInfo.db'.
+2025-11-19 01:12:47.962 +00:00 [DBG] Executing DbCommand [Parameters=[], CommandType='"Text"', CommandTimeout='30']
+SELECT COUNT(*) FROM "sqlite_master" WHERE "name" = '__EFMigrationsHistory' AND "type" = 'table';
+2025-11-19 01:12:47.965 +00:00 [INF] Executed DbCommand (2ms) [Parameters=[], CommandType='"Text"', CommandTimeout='30']
+SELECT COUNT(*) FROM "sqlite_master" WHERE "name" = '__EFMigrationsHistory' AND "type" = 'table';
+2025-11-19 01:12:47.965 +00:00 [DBG] Closing connection to database 'main' on server 'C:\Users\LENOVO\Dev\Pluralsight\CityInfo.API\CityInfo.API\CityInfo.db'.
+2025-11-19 01:12:47.965 +00:00 [DBG] Closed connection to database 'main' on server 'CityInfo.db' (0ms).
+2025-11-19 01:12:47.966 +00:00 [DBG] Opening connection to database 'main' on server 'CityInfo.db'.
+2025-11-19 01:12:47.966 +00:00 [DBG] Opened connection to database 'main' on server 'C:\Users\LENOVO\Dev\Pluralsight\CityInfo.API\CityInfo.API\CityInfo.db'.
+2025-11-19 01:12:47.966 +00:00 [DBG] Creating DbCommand for 'ExecuteReader'.
+2025-11-19 01:12:47.967 +00:00 [DBG] Created DbCommand for 'ExecuteReader' (0ms).
+2025-11-19 01:12:47.967 +00:00 [DBG] Initialized DbCommand for 'ExecuteReader' (0ms).
+2025-11-19 01:12:47.967 +00:00 [DBG] Executing DbCommand [Parameters=[], CommandType='"Text"', CommandTimeout='30']
+SELECT "MigrationId", "ProductVersion"
+FROM "__EFMigrationsHistory"
+ORDER BY "MigrationId";
+2025-11-19 01:12:47.967 +00:00 [INF] Executed DbCommand (1ms) [Parameters=[], CommandType='"Text"', CommandTimeout='30']
+SELECT "MigrationId", "ProductVersion"
+FROM "__EFMigrationsHistory"
+ORDER BY "MigrationId";
+2025-11-19 01:12:47.969 +00:00 [DBG] Closing data reader to 'main' on server 'C:\Users\LENOVO\Dev\Pluralsight\CityInfo.API\CityInfo.API\CityInfo.db'.
+2025-11-19 01:12:47.970 +00:00 [DBG] A data reader for 'main' on server 'C:\Users\LENOVO\Dev\Pluralsight\CityInfo.API\CityInfo.API\CityInfo.db' is being disposed after spending 1ms reading results.
+2025-11-19 01:12:47.970 +00:00 [DBG] Closing connection to database 'main' on server 'C:\Users\LENOVO\Dev\Pluralsight\CityInfo.API\CityInfo.API\CityInfo.db'.
+2025-11-19 01:12:47.970 +00:00 [DBG] Closed connection to database 'main' on server 'CityInfo.db' (0ms).
+2025-11-19 01:12:47.980 +00:00 [INF] Applying migration '20251119010246_CityInfoDBInitialMigration'.
+2025-11-19 01:12:47.999 +00:00 [DBG] Opening connection to database 'main' on server 'CityInfo.db'.
+2025-11-19 01:12:47.999 +00:00 [DBG] Opened connection to database 'main' on server 'C:\Users\LENOVO\Dev\Pluralsight\CityInfo.API\CityInfo.API\CityInfo.db'.
+2025-11-19 01:12:48.002 +00:00 [DBG] Beginning transaction with isolation level 'Unspecified'.
+2025-11-19 01:12:48.004 +00:00 [DBG] Began transaction with isolation level 'Serializable'.
+2025-11-19 01:12:48.005 +00:00 [DBG] Creating DbCommand for 'ExecuteNonQuery'.
+2025-11-19 01:12:48.005 +00:00 [DBG] Created DbCommand for 'ExecuteNonQuery' (0ms).
+2025-11-19 01:12:48.005 +00:00 [DBG] Initialized DbCommand for 'ExecuteNonQuery' (0ms).
+2025-11-19 01:12:48.005 +00:00 [DBG] Executing DbCommand [Parameters=[], CommandType='"Text"', CommandTimeout='30']
+CREATE TABLE "Cities" (
+    "Id" INTEGER NOT NULL CONSTRAINT "PK_Cities" PRIMARY KEY AUTOINCREMENT,
+    "Name" TEXT NOT NULL,
+    "Description" TEXT NULL
+);
+2025-11-19 01:12:48.006 +00:00 [INF] Executed DbCommand (1ms) [Parameters=[], CommandType='"Text"', CommandTimeout='30']
+CREATE TABLE "Cities" (
+    "Id" INTEGER NOT NULL CONSTRAINT "PK_Cities" PRIMARY KEY AUTOINCREMENT,
+    "Name" TEXT NOT NULL,
+    "Description" TEXT NULL
+);
+2025-11-19 01:12:48.006 +00:00 [DBG] Creating DbCommand for 'ExecuteNonQuery'.
+2025-11-19 01:12:48.006 +00:00 [DBG] Created DbCommand for 'ExecuteNonQuery' (0ms).
+2025-11-19 01:12:48.006 +00:00 [DBG] Initialized DbCommand for 'ExecuteNonQuery' (0ms).
+2025-11-19 01:12:48.006 +00:00 [DBG] Executing DbCommand [Parameters=[], CommandType='"Text"', CommandTimeout='30']
+CREATE TABLE "PointsOfInterest" (
+    "Id" INTEGER NOT NULL CONSTRAINT "PK_PointsOfInterest" PRIMARY KEY AUTOINCREMENT,
+    "Name" TEXT NOT NULL,
+    "CityId" INTEGER NOT NULL,
+    CONSTRAINT "FK_PointsOfInterest_Cities_CityId" FOREIGN KEY ("CityId") REFERENCES "Cities" ("Id") ON DELETE CASCADE
+);
+2025-11-19 01:12:48.006 +00:00 [INF] Executed DbCommand (0ms) [Parameters=[], CommandType='"Text"', CommandTimeout='30']
+CREATE TABLE "PointsOfInterest" (
+    "Id" INTEGER NOT NULL CONSTRAINT "PK_PointsOfInterest" PRIMARY KEY AUTOINCREMENT,
+    "Name" TEXT NOT NULL,
+    "CityId" INTEGER NOT NULL,
+    CONSTRAINT "FK_PointsOfInterest_Cities_CityId" FOREIGN KEY ("CityId") REFERENCES "Cities" ("Id") ON DELETE CASCADE
+);
+2025-11-19 01:12:48.006 +00:00 [DBG] Creating DbCommand for 'ExecuteNonQuery'.
+2025-11-19 01:12:48.006 +00:00 [DBG] Created DbCommand for 'ExecuteNonQuery' (0ms).
+2025-11-19 01:12:48.006 +00:00 [DBG] Initialized DbCommand for 'ExecuteNonQuery' (0ms).
+2025-11-19 01:12:48.006 +00:00 [DBG] Executing DbCommand [Parameters=[], CommandType='"Text"', CommandTimeout='30']
+CREATE INDEX "IX_PointsOfInterest_CityId" ON "PointsOfInterest" ("CityId");
+2025-11-19 01:12:48.007 +00:00 [INF] Executed DbCommand (1ms) [Parameters=[], CommandType='"Text"', CommandTimeout='30']
+CREATE INDEX "IX_PointsOfInterest_CityId" ON "PointsOfInterest" ("CityId");
+2025-11-19 01:12:48.007 +00:00 [DBG] Creating DbCommand for 'ExecuteNonQuery'.
+2025-11-19 01:12:48.007 +00:00 [DBG] Created DbCommand for 'ExecuteNonQuery' (0ms).
+2025-11-19 01:12:48.007 +00:00 [DBG] Initialized DbCommand for 'ExecuteNonQuery' (0ms).
+2025-11-19 01:12:48.007 +00:00 [DBG] Executing DbCommand [Parameters=[], CommandType='"Text"', CommandTimeout='30']
+INSERT INTO "__EFMigrationsHistory" ("MigrationId", "ProductVersion")
+VALUES ('20251119010246_CityInfoDBInitialMigration', '8.0.1');
+2025-11-19 01:12:48.007 +00:00 [INF] Executed DbCommand (0ms) [Parameters=[], CommandType='"Text"', CommandTimeout='30']
+INSERT INTO "__EFMigrationsHistory" ("MigrationId", "ProductVersion")
+VALUES ('20251119010246_CityInfoDBInitialMigration', '8.0.1');
+2025-11-19 01:12:48.008 +00:00 [DBG] Committing transaction.
+2025-11-19 01:12:48.011 +00:00 [DBG] Committed transaction.
+2025-11-19 01:12:48.012 +00:00 [DBG] Disposing transaction.
+2025-11-19 01:12:48.012 +00:00 [DBG] Closing connection to database 'main' on server 'C:\Users\LENOVO\Dev\Pluralsight\CityInfo.API\CityInfo.API\CityInfo.db'.
+2025-11-19 01:12:48.012 +00:00 [DBG] Closed connection to database 'main' on server 'CityInfo.db' (0ms).
+2025-11-19 01:12:48.014 +00:00 [DBG] 'CityInfoContext' disposed.
+2025-11-19 01:12:48.015 +00:00 [DBG] Disposing connection to database 'main' on server 'CityInfo.db'.
+2025-11-19 01:12:48.015 +00:00 [DBG] Disposed connection to database 'main' on server 'CityInfo.db' (0ms).
+2025-11-19 02:33:55.973 +00:00 [DBG] An 'IServiceProvider' was created for internal use by Entity Framework.
+2025-11-19 02:33:56.362 +00:00 [DBG] Entity Framework Core 8.0.1 initialized 'CityInfoContext' using provider 'Microsoft.EntityFrameworkCore.Sqlite:8.0.1' with options: None
+2025-11-19 02:33:56.732 +00:00 [DBG] 'CityInfoContext' disposed.
+2025-11-19 02:37:38.787 +00:00 [DBG] An 'IServiceProvider' was created for internal use by Entity Framework.
+2025-11-19 02:37:39.534 +00:00 [DBG] Entity Framework Core 8.0.1 initialized 'CityInfoContext' using provider 'Microsoft.EntityFrameworkCore.Sqlite:8.0.1' with options: None
+2025-11-19 02:37:39.549 +00:00 [DBG] Creating DbConnection.
+2025-11-19 02:37:39.556 +00:00 [DBG] Created DbConnection. (4ms).
+2025-11-19 02:37:39.559 +00:00 [DBG] Migrating using database 'main' on server 'CityInfo.db'.
+2025-11-19 02:37:39.561 +00:00 [DBG] Creating DbConnection.
+2025-11-19 02:37:39.563 +00:00 [DBG] Created DbConnection. (1ms).
+2025-11-19 02:37:39.564 +00:00 [DBG] Opening connection to database 'main' on server 'CityInfo.db'.
+2025-11-19 02:37:39.571 +00:00 [DBG] Opened connection to database 'main' on server 'C:\Users\LENOVO\Dev\Pluralsight\CityInfo.API\CityInfo.API\CityInfo.db'.
+2025-11-19 02:37:39.575 +00:00 [DBG] Disposing connection to database 'main' on server 'CityInfo.db'.
+2025-11-19 02:37:39.578 +00:00 [DBG] Disposed connection to database 'main' on server 'CityInfo.db' (0ms).
+2025-11-19 02:37:39.583 +00:00 [DBG] Creating DbCommand for 'ExecuteScalar'.
+2025-11-19 02:37:39.586 +00:00 [DBG] Created DbCommand for 'ExecuteScalar' (2ms).
+2025-11-19 02:37:39.587 +00:00 [DBG] Initialized DbCommand for 'ExecuteScalar' (5ms).
+2025-11-19 02:37:39.587 +00:00 [DBG] Opening connection to database 'main' on server 'CityInfo.db'.
+2025-11-19 02:37:39.589 +00:00 [DBG] Opened connection to database 'main' on server 'C:\Users\LENOVO\Dev\Pluralsight\CityInfo.API\CityInfo.API\CityInfo.db'.
+2025-11-19 02:37:39.594 +00:00 [DBG] Executing DbCommand [Parameters=[], CommandType='"Text"', CommandTimeout='30']
+SELECT COUNT(*) FROM "sqlite_master" WHERE "name" = '__EFMigrationsHistory' AND "type" = 'table';
+2025-11-19 02:37:39.607 +00:00 [INF] Executed DbCommand (13ms) [Parameters=[], CommandType='"Text"', CommandTimeout='30']
+SELECT COUNT(*) FROM "sqlite_master" WHERE "name" = '__EFMigrationsHistory' AND "type" = 'table';
+2025-11-19 02:37:39.609 +00:00 [DBG] Closing connection to database 'main' on server 'C:\Users\LENOVO\Dev\Pluralsight\CityInfo.API\CityInfo.API\CityInfo.db'.
+2025-11-19 02:37:39.610 +00:00 [DBG] Closed connection to database 'main' on server 'CityInfo.db' (1ms).
+2025-11-19 02:37:39.610 +00:00 [DBG] Creating DbConnection.
+2025-11-19 02:37:39.611 +00:00 [DBG] Created DbConnection. (0ms).
+2025-11-19 02:37:39.611 +00:00 [DBG] Opening connection to database 'main' on server 'CityInfo.db'.
+2025-11-19 02:37:39.611 +00:00 [DBG] Opened connection to database 'main' on server 'C:\Users\LENOVO\Dev\Pluralsight\CityInfo.API\CityInfo.API\CityInfo.db'.
+2025-11-19 02:37:39.611 +00:00 [DBG] Disposing connection to database 'main' on server 'CityInfo.db'.
+2025-11-19 02:37:39.611 +00:00 [DBG] Disposed connection to database 'main' on server 'CityInfo.db' (0ms).
+2025-11-19 02:37:39.611 +00:00 [DBG] Creating DbCommand for 'ExecuteScalar'.
+2025-11-19 02:37:39.612 +00:00 [DBG] Created DbCommand for 'ExecuteScalar' (0ms).
+2025-11-19 02:37:39.612 +00:00 [DBG] Initialized DbCommand for 'ExecuteScalar' (0ms).
+2025-11-19 02:37:39.612 +00:00 [DBG] Opening connection to database 'main' on server 'CityInfo.db'.
+2025-11-19 02:37:39.612 +00:00 [DBG] Opened connection to database 'main' on server 'C:\Users\LENOVO\Dev\Pluralsight\CityInfo.API\CityInfo.API\CityInfo.db'.
+2025-11-19 02:37:39.612 +00:00 [DBG] Executing DbCommand [Parameters=[], CommandType='"Text"', CommandTimeout='30']
+SELECT COUNT(*) FROM "sqlite_master" WHERE "name" = '__EFMigrationsHistory' AND "type" = 'table';
+2025-11-19 02:37:39.612 +00:00 [INF] Executed DbCommand (0ms) [Parameters=[], CommandType='"Text"', CommandTimeout='30']
+SELECT COUNT(*) FROM "sqlite_master" WHERE "name" = '__EFMigrationsHistory' AND "type" = 'table';
+2025-11-19 02:37:39.612 +00:00 [DBG] Closing connection to database 'main' on server 'C:\Users\LENOVO\Dev\Pluralsight\CityInfo.API\CityInfo.API\CityInfo.db'.
+2025-11-19 02:37:39.612 +00:00 [DBG] Closed connection to database 'main' on server 'CityInfo.db' (0ms).
+2025-11-19 02:37:39.624 +00:00 [DBG] Opening connection to database 'main' on server 'CityInfo.db'.
+2025-11-19 02:37:39.624 +00:00 [DBG] Opened connection to database 'main' on server 'C:\Users\LENOVO\Dev\Pluralsight\CityInfo.API\CityInfo.API\CityInfo.db'.
+2025-11-19 02:37:39.624 +00:00 [DBG] Creating DbCommand for 'ExecuteReader'.
+2025-11-19 02:37:39.624 +00:00 [DBG] Created DbCommand for 'ExecuteReader' (0ms).
+2025-11-19 02:37:39.624 +00:00 [DBG] Initialized DbCommand for 'ExecuteReader' (0ms).
+2025-11-19 02:37:39.624 +00:00 [DBG] Executing DbCommand [Parameters=[], CommandType='"Text"', CommandTimeout='30']
+SELECT "MigrationId", "ProductVersion"
+FROM "__EFMigrationsHistory"
+ORDER BY "MigrationId";
+2025-11-19 02:37:39.625 +00:00 [INF] Executed DbCommand (0ms) [Parameters=[], CommandType='"Text"', CommandTimeout='30']
+SELECT "MigrationId", "ProductVersion"
+FROM "__EFMigrationsHistory"
+ORDER BY "MigrationId";
+2025-11-19 02:37:39.627 +00:00 [DBG] Closing data reader to 'main' on server 'C:\Users\LENOVO\Dev\Pluralsight\CityInfo.API\CityInfo.API\CityInfo.db'.
+2025-11-19 02:37:39.627 +00:00 [DBG] A data reader for 'main' on server 'C:\Users\LENOVO\Dev\Pluralsight\CityInfo.API\CityInfo.API\CityInfo.db' is being disposed after spending 1ms reading results.
+2025-11-19 02:37:39.627 +00:00 [DBG] Closing connection to database 'main' on server 'C:\Users\LENOVO\Dev\Pluralsight\CityInfo.API\CityInfo.API\CityInfo.db'.
+2025-11-19 02:37:39.627 +00:00 [DBG] Closed connection to database 'main' on server 'CityInfo.db' (0ms).
+2025-11-19 02:37:39.634 +00:00 [INF] Applying migration '20251119023356_CityInfoDBAddPOIDescription'.
+2025-11-19 02:37:39.655 +00:00 [DBG] Opening connection to database 'main' on server 'CityInfo.db'.
+2025-11-19 02:37:39.777 +00:00 [DBG] Opened connection to database 'main' on server 'C:\Users\LENOVO\Dev\Pluralsight\CityInfo.API\CityInfo.API\CityInfo.db'.
+2025-11-19 02:37:39.780 +00:00 [DBG] Beginning transaction with isolation level 'Unspecified'.
+2025-11-19 02:37:39.784 +00:00 [DBG] Began transaction with isolation level 'Serializable'.
+2025-11-19 02:37:39.785 +00:00 [DBG] Creating DbCommand for 'ExecuteNonQuery'.
+2025-11-19 02:37:39.785 +00:00 [DBG] Created DbCommand for 'ExecuteNonQuery' (0ms).
+2025-11-19 02:37:39.786 +00:00 [DBG] Initialized DbCommand for 'ExecuteNonQuery' (0ms).
+2025-11-19 02:37:39.786 +00:00 [DBG] Executing DbCommand [Parameters=[], CommandType='"Text"', CommandTimeout='30']
+ALTER TABLE "PointsOfInterest" ADD "Description" TEXT NULL;
+2025-11-19 02:37:39.787 +00:00 [INF] Executed DbCommand (1ms) [Parameters=[], CommandType='"Text"', CommandTimeout='30']
+ALTER TABLE "PointsOfInterest" ADD "Description" TEXT NULL;
+2025-11-19 02:37:39.787 +00:00 [DBG] Creating DbCommand for 'ExecuteNonQuery'.
+2025-11-19 02:37:39.787 +00:00 [DBG] Created DbCommand for 'ExecuteNonQuery' (0ms).
+2025-11-19 02:37:39.787 +00:00 [DBG] Initialized DbCommand for 'ExecuteNonQuery' (0ms).
+2025-11-19 02:37:39.788 +00:00 [DBG] Executing DbCommand [Parameters=[], CommandType='"Text"', CommandTimeout='30']
+INSERT INTO "__EFMigrationsHistory" ("MigrationId", "ProductVersion")
+VALUES ('20251119023356_CityInfoDBAddPOIDescription', '8.0.1');
+2025-11-19 02:37:39.788 +00:00 [INF] Executed DbCommand (0ms) [Parameters=[], CommandType='"Text"', CommandTimeout='30']
+INSERT INTO "__EFMigrationsHistory" ("MigrationId", "ProductVersion")
+VALUES ('20251119023356_CityInfoDBAddPOIDescription', '8.0.1');
+2025-11-19 02:37:39.789 +00:00 [DBG] Committing transaction.
+2025-11-19 02:37:39.800 +00:00 [DBG] Committed transaction.
+2025-11-19 02:37:39.801 +00:00 [DBG] Disposing transaction.
+2025-11-19 02:37:39.801 +00:00 [DBG] Closing connection to database 'main' on server 'C:\Users\LENOVO\Dev\Pluralsight\CityInfo.API\CityInfo.API\CityInfo.db'.
+2025-11-19 02:37:39.801 +00:00 [DBG] Closed connection to database 'main' on server 'CityInfo.db' (0ms).
+2025-11-19 02:37:39.802 +00:00 [DBG] 'CityInfoContext' disposed.
+2025-11-19 02:37:39.803 +00:00 [DBG] Disposing connection to database 'main' on server 'CityInfo.db'.
+2025-11-19 02:37:39.803 +00:00 [DBG] Disposed connection to database 'main' on server 'CityInfo.db' (0ms).
+2025-11-19 02:43:20.800 +00:00 [DBG] An 'IServiceProvider' was created for internal use by Entity Framework.
+2025-11-19 02:43:21.380 +00:00 [DBG] Entity Framework Core 8.0.1 initialized 'CityInfoContext' using provider 'Microsoft.EntityFrameworkCore.Sqlite:8.0.1' with options: None
+2025-11-19 02:43:21.891 +00:00 [DBG] 'CityInfoContext' disposed.
+2025-11-19 02:43:38.434 +00:00 [DBG] An 'IServiceProvider' was created for internal use by Entity Framework.
+2025-11-19 02:43:38.899 +00:00 [DBG] Entity Framework Core 8.0.1 initialized 'CityInfoContext' using provider 'Microsoft.EntityFrameworkCore.Sqlite:8.0.1' with options: None
+2025-11-19 02:43:38.915 +00:00 [DBG] Creating DbConnection.
+2025-11-19 02:43:38.926 +00:00 [DBG] Created DbConnection. (7ms).
+2025-11-19 02:43:38.930 +00:00 [DBG] Migrating using database 'main' on server 'CityInfo.db'.
+2025-11-19 02:43:38.931 +00:00 [DBG] Creating DbConnection.
+2025-11-19 02:43:38.933 +00:00 [DBG] Created DbConnection. (1ms).
+2025-11-19 02:43:38.934 +00:00 [DBG] Opening connection to database 'main' on server 'CityInfo.db'.
+2025-11-19 02:43:38.942 +00:00 [DBG] Opened connection to database 'main' on server 'C:\Users\LENOVO\Dev\Pluralsight\CityInfo.API\CityInfo.API\CityInfo.db'.
+2025-11-19 02:43:38.946 +00:00 [DBG] Disposing connection to database 'main' on server 'CityInfo.db'.
+2025-11-19 02:43:38.949 +00:00 [DBG] Disposed connection to database 'main' on server 'CityInfo.db' (0ms).
+2025-11-19 02:43:38.955 +00:00 [DBG] Creating DbCommand for 'ExecuteScalar'.
+2025-11-19 02:43:38.958 +00:00 [DBG] Created DbCommand for 'ExecuteScalar' (3ms).
+2025-11-19 02:43:38.959 +00:00 [DBG] Initialized DbCommand for 'ExecuteScalar' (6ms).
+2025-11-19 02:43:38.960 +00:00 [DBG] Opening connection to database 'main' on server 'CityInfo.db'.
+2025-11-19 02:43:38.963 +00:00 [DBG] Opened connection to database 'main' on server 'C:\Users\LENOVO\Dev\Pluralsight\CityInfo.API\CityInfo.API\CityInfo.db'.
+2025-11-19 02:43:38.968 +00:00 [DBG] Executing DbCommand [Parameters=[], CommandType='"Text"', CommandTimeout='30']
+SELECT COUNT(*) FROM "sqlite_master" WHERE "name" = '__EFMigrationsHistory' AND "type" = 'table';
+2025-11-19 02:43:38.985 +00:00 [INF] Executed DbCommand (16ms) [Parameters=[], CommandType='"Text"', CommandTimeout='30']
+SELECT COUNT(*) FROM "sqlite_master" WHERE "name" = '__EFMigrationsHistory' AND "type" = 'table';
+2025-11-19 02:43:38.987 +00:00 [DBG] Closing connection to database 'main' on server 'C:\Users\LENOVO\Dev\Pluralsight\CityInfo.API\CityInfo.API\CityInfo.db'.
+2025-11-19 02:43:38.989 +00:00 [DBG] Closed connection to database 'main' on server 'CityInfo.db' (1ms).
+2025-11-19 02:43:38.989 +00:00 [DBG] Creating DbConnection.
+2025-11-19 02:43:38.989 +00:00 [DBG] Created DbConnection. (0ms).
+2025-11-19 02:43:38.989 +00:00 [DBG] Opening connection to database 'main' on server 'CityInfo.db'.
+2025-11-19 02:43:38.990 +00:00 [DBG] Opened connection to database 'main' on server 'C:\Users\LENOVO\Dev\Pluralsight\CityInfo.API\CityInfo.API\CityInfo.db'.
+2025-11-19 02:43:38.990 +00:00 [DBG] Disposing connection to database 'main' on server 'CityInfo.db'.
+2025-11-19 02:43:38.990 +00:00 [DBG] Disposed connection to database 'main' on server 'CityInfo.db' (0ms).
+2025-11-19 02:43:38.990 +00:00 [DBG] Creating DbCommand for 'ExecuteScalar'.
+2025-11-19 02:43:38.990 +00:00 [DBG] Created DbCommand for 'ExecuteScalar' (0ms).
+2025-11-19 02:43:38.990 +00:00 [DBG] Initialized DbCommand for 'ExecuteScalar' (0ms).
+2025-11-19 02:43:38.990 +00:00 [DBG] Opening connection to database 'main' on server 'CityInfo.db'.
+2025-11-19 02:43:38.990 +00:00 [DBG] Opened connection to database 'main' on server 'C:\Users\LENOVO\Dev\Pluralsight\CityInfo.API\CityInfo.API\CityInfo.db'.
+2025-11-19 02:43:38.991 +00:00 [DBG] Executing DbCommand [Parameters=[], CommandType='"Text"', CommandTimeout='30']
+SELECT COUNT(*) FROM "sqlite_master" WHERE "name" = '__EFMigrationsHistory' AND "type" = 'table';
+2025-11-19 02:43:38.991 +00:00 [INF] Executed DbCommand (0ms) [Parameters=[], CommandType='"Text"', CommandTimeout='30']
+SELECT COUNT(*) FROM "sqlite_master" WHERE "name" = '__EFMigrationsHistory' AND "type" = 'table';
+2025-11-19 02:43:38.991 +00:00 [DBG] Closing connection to database 'main' on server 'C:\Users\LENOVO\Dev\Pluralsight\CityInfo.API\CityInfo.API\CityInfo.db'.
+2025-11-19 02:43:38.991 +00:00 [DBG] Closed connection to database 'main' on server 'CityInfo.db' (0ms).
+2025-11-19 02:43:39.004 +00:00 [DBG] Opening connection to database 'main' on server 'CityInfo.db'.
+2025-11-19 02:43:39.004 +00:00 [DBG] Opened connection to database 'main' on server 'C:\Users\LENOVO\Dev\Pluralsight\CityInfo.API\CityInfo.API\CityInfo.db'.
+2025-11-19 02:43:39.004 +00:00 [DBG] Creating DbCommand for 'ExecuteReader'.
+2025-11-19 02:43:39.004 +00:00 [DBG] Created DbCommand for 'ExecuteReader' (0ms).
+2025-11-19 02:43:39.004 +00:00 [DBG] Initialized DbCommand for 'ExecuteReader' (0ms).
+2025-11-19 02:43:39.004 +00:00 [DBG] Executing DbCommand [Parameters=[], CommandType='"Text"', CommandTimeout='30']
+SELECT "MigrationId", "ProductVersion"
+FROM "__EFMigrationsHistory"
+ORDER BY "MigrationId";
+2025-11-19 02:43:39.005 +00:00 [INF] Executed DbCommand (0ms) [Parameters=[], CommandType='"Text"', CommandTimeout='30']
+SELECT "MigrationId", "ProductVersion"
+FROM "__EFMigrationsHistory"
+ORDER BY "MigrationId";
+2025-11-19 02:43:39.007 +00:00 [DBG] Closing data reader to 'main' on server 'C:\Users\LENOVO\Dev\Pluralsight\CityInfo.API\CityInfo.API\CityInfo.db'.
+2025-11-19 02:43:39.007 +00:00 [DBG] A data reader for 'main' on server 'C:\Users\LENOVO\Dev\Pluralsight\CityInfo.API\CityInfo.API\CityInfo.db' is being disposed after spending 2ms reading results.
+2025-11-19 02:43:39.007 +00:00 [DBG] Closing connection to database 'main' on server 'C:\Users\LENOVO\Dev\Pluralsight\CityInfo.API\CityInfo.API\CityInfo.db'.
+2025-11-19 02:43:39.008 +00:00 [DBG] Closed connection to database 'main' on server 'CityInfo.db' (0ms).
+2025-11-19 02:43:39.017 +00:00 [INF] Applying migration '20251119024321_InitialDataSeed'.
+2025-11-19 02:43:39.095 +00:00 [DBG] Opening connection to database 'main' on server 'CityInfo.db'.
+2025-11-19 02:43:39.096 +00:00 [DBG] Opened connection to database 'main' on server 'C:\Users\LENOVO\Dev\Pluralsight\CityInfo.API\CityInfo.API\CityInfo.db'.
+2025-11-19 02:43:39.097 +00:00 [DBG] Beginning transaction with isolation level 'Unspecified'.
+2025-11-19 02:43:39.099 +00:00 [DBG] Began transaction with isolation level 'Serializable'.
+2025-11-19 02:43:39.100 +00:00 [DBG] Creating DbCommand for 'ExecuteNonQuery'.
+2025-11-19 02:43:39.100 +00:00 [DBG] Created DbCommand for 'ExecuteNonQuery' (0ms).
+2025-11-19 02:43:39.101 +00:00 [DBG] Initialized DbCommand for 'ExecuteNonQuery' (0ms).
+2025-11-19 02:43:39.101 +00:00 [DBG] Executing DbCommand [Parameters=[], CommandType='"Text"', CommandTimeout='30']
+INSERT INTO "Cities" ("Id", "Description", "Name")
+VALUES (1, 'The one with that big park.', 'New York City');
+SELECT changes();
+
+INSERT INTO "Cities" ("Id", "Description", "Name")
+VALUES (2, 'The one with the cathedral that was never really finished.', 'Antwerp');
+SELECT changes();
+
+INSERT INTO "Cities" ("Id", "Description", "Name")
+VALUES (3, 'The one with that big tower.', 'Paris');
+SELECT changes();
+2025-11-19 02:43:39.101 +00:00 [INF] Executed DbCommand (0ms) [Parameters=[], CommandType='"Text"', CommandTimeout='30']
+INSERT INTO "Cities" ("Id", "Description", "Name")
+VALUES (1, 'The one with that big park.', 'New York City');
+SELECT changes();
+
+INSERT INTO "Cities" ("Id", "Description", "Name")
+VALUES (2, 'The one with the cathedral that was never really finished.', 'Antwerp');
+SELECT changes();
+
+INSERT INTO "Cities" ("Id", "Description", "Name")
+VALUES (3, 'The one with that big tower.', 'Paris');
+SELECT changes();
+2025-11-19 02:43:39.101 +00:00 [DBG] Creating DbCommand for 'ExecuteNonQuery'.
+2025-11-19 02:43:39.101 +00:00 [DBG] Created DbCommand for 'ExecuteNonQuery' (0ms).
+2025-11-19 02:43:39.101 +00:00 [DBG] Initialized DbCommand for 'ExecuteNonQuery' (0ms).
+2025-11-19 02:43:39.102 +00:00 [DBG] Executing DbCommand [Parameters=[], CommandType='"Text"', CommandTimeout='30']
+INSERT INTO "PointsOfInterest" ("Id", "CityId", "Description", "Name")
+VALUES (1, 1, 'The most visited urban park in the United States.', 'Central Park');
+SELECT changes();
+
+INSERT INTO "PointsOfInterest" ("Id", "CityId", "Description", "Name")
+VALUES (2, 1, 'A 102-story skyscraper located in Midtown Manhattan.', 'Empire State Building');
+SELECT changes();
+
+INSERT INTO "PointsOfInterest" ("Id", "CityId", "Description", "Name")
+VALUES (3, 2, 'A Gothic style cathedral, conceived by architects Jan and Pieter Appelmans.', 'Cathedral of Our Lady');
+SELECT changes();
+
+INSERT INTO "PointsOfInterest" ("Id", "CityId", "Description", "Name")
+VALUES (4, 2, 'The the finest example of railway architecture in Belgium.', 'Antwerp Central Station');
+SELECT changes();
+
+INSERT INTO "PointsOfInterest" ("Id", "CityId", "Description", "Name")
+VALUES (5, 3, 'A wrought iron lattice tower on the Champ de Mars, named after engineer Gustave Eiffel.', 'Eiffel Tower');
+SELECT changes();
+
+INSERT INTO "PointsOfInterest" ("Id", "CityId", "Description", "Name")
+VALUES (6, 3, 'The world''s largest museum.', 'The Louvre');
+SELECT changes();
+2025-11-19 02:43:39.102 +00:00 [INF] Executed DbCommand (0ms) [Parameters=[], CommandType='"Text"', CommandTimeout='30']
+INSERT INTO "PointsOfInterest" ("Id", "CityId", "Description", "Name")
+VALUES (1, 1, 'The most visited urban park in the United States.', 'Central Park');
+SELECT changes();
+
+INSERT INTO "PointsOfInterest" ("Id", "CityId", "Description", "Name")
+VALUES (2, 1, 'A 102-story skyscraper located in Midtown Manhattan.', 'Empire State Building');
+SELECT changes();
+
+INSERT INTO "PointsOfInterest" ("Id", "CityId", "Description", "Name")
+VALUES (3, 2, 'A Gothic style cathedral, conceived by architects Jan and Pieter Appelmans.', 'Cathedral of Our Lady');
+SELECT changes();
+
+INSERT INTO "PointsOfInterest" ("Id", "CityId", "Description", "Name")
+VALUES (4, 2, 'The the finest example of railway architecture in Belgium.', 'Antwerp Central Station');
+SELECT changes();
+
+INSERT INTO "PointsOfInterest" ("Id", "CityId", "Description", "Name")
+VALUES (5, 3, 'A wrought iron lattice tower on the Champ de Mars, named after engineer Gustave Eiffel.', 'Eiffel Tower');
+SELECT changes();
+
+INSERT INTO "PointsOfInterest" ("Id", "CityId", "Description", "Name")
+VALUES (6, 3, 'The world''s largest museum.', 'The Louvre');
+SELECT changes();
+2025-11-19 02:43:40.744 +00:00 [DBG] Creating DbCommand for 'ExecuteNonQuery'.
+2025-11-19 02:43:40.744 +00:00 [DBG] Created DbCommand for 'ExecuteNonQuery' (0ms).
+2025-11-19 02:43:40.745 +00:00 [DBG] Initialized DbCommand for 'ExecuteNonQuery' (0ms).
+2025-11-19 02:43:40.745 +00:00 [DBG] Executing DbCommand [Parameters=[], CommandType='"Text"', CommandTimeout='30']
+INSERT INTO "__EFMigrationsHistory" ("MigrationId", "ProductVersion")
+VALUES ('20251119024321_InitialDataSeed', '8.0.1');
+2025-11-19 02:43:40.745 +00:00 [INF] Executed DbCommand (0ms) [Parameters=[], CommandType='"Text"', CommandTimeout='30']
+INSERT INTO "__EFMigrationsHistory" ("MigrationId", "ProductVersion")
+VALUES ('20251119024321_InitialDataSeed', '8.0.1');
+2025-11-19 02:43:40.747 +00:00 [DBG] Committing transaction.
+2025-11-19 02:43:40.763 +00:00 [DBG] Committed transaction.
+2025-11-19 02:43:40.764 +00:00 [DBG] Disposing transaction.
+2025-11-19 02:43:40.764 +00:00 [DBG] Closing connection to database 'main' on server 'C:\Users\LENOVO\Dev\Pluralsight\CityInfo.API\CityInfo.API\CityInfo.db'.
+2025-11-19 02:43:40.764 +00:00 [DBG] Closed connection to database 'main' on server 'CityInfo.db' (0ms).
+2025-11-19 02:43:40.765 +00:00 [DBG] 'CityInfoContext' disposed.
+2025-11-19 02:43:40.766 +00:00 [DBG] Disposing connection to database 'main' on server 'CityInfo.db'.
+2025-11-19 02:43:40.766 +00:00 [DBG] Disposed connection to database 'main' on server 'CityInfo.db' (0ms).
+2025-11-19 03:10:15.998 +00:00 [DBG] Registered model binder providers, in the following order: ["Microsoft.AspNetCore.Mvc.ModelBinding.Binders.BinderTypeModelBinderProvider","Microsoft.AspNetCore.Mvc.ModelBinding.Binders.ServicesModelBinderProvider","Microsoft.AspNetCore.Mvc.ModelBinding.Binders.BodyModelBinderProvider","Microsoft.AspNetCore.Mvc.ModelBinding.Binders.HeaderModelBinderProvider","Microsoft.AspNetCore.Mvc.ModelBinding.Binders.FloatingPointTypeModelBinderProvider","Microsoft.AspNetCore.Mvc.ModelBinding.Binders.EnumTypeModelBinderProvider","Microsoft.AspNetCore.Mvc.ModelBinding.Binders.DateTimeModelBinderProvider","Microsoft.AspNetCore.Mvc.ModelBinding.Binders.SimpleTypeModelBinderProvider","Microsoft.AspNetCore.Mvc.ModelBinding.Binders.TryParseModelBinderProvider","Microsoft.AspNetCore.Mvc.ModelBinding.Binders.CancellationTokenModelBinderProvider","Microsoft.AspNetCore.Mvc.ModelBinding.Binders.ByteArrayModelBinderProvider","Microsoft.AspNetCore.Mvc.ModelBinding.Binders.FormFileModelBinderProvider","Microsoft.AspNetCore.Mvc.ModelBinding.Binders.FormCollectionModelBinderProvider","Microsoft.AspNetCore.Mvc.ModelBinding.Binders.KeyValuePairModelBinderProvider","Microsoft.AspNetCore.Mvc.ModelBinding.Binders.DictionaryModelBinderProvider","Microsoft.AspNetCore.Mvc.ModelBinding.Binders.ArrayModelBinderProvider","Microsoft.AspNetCore.Mvc.ModelBinding.Binders.CollectionModelBinderProvider","Microsoft.AspNetCore.Mvc.ModelBinding.Binders.ComplexObjectModelBinderProvider"]
+2025-11-19 03:10:16.300 +00:00 [DBG] Hosting starting
+2025-11-19 03:10:16.323 +00:00 [DBG] Middleware loaded
+2025-11-19 03:10:16.327 +00:00 [DBG] Middleware loaded. Script /_framework/aspnetcore-browser-refresh.js (16509 B).
+2025-11-19 03:10:16.331 +00:00 [DBG] Middleware loaded. Script /_framework/blazor-hotreload.js (799 B).
+2025-11-19 03:10:16.460 +00:00 [DBG] Middleware loaded: DOTNET_MODIFIABLE_ASSEMBLIES=debug, __ASPNETCORE_BROWSER_TOOLS=true
+2025-11-19 03:10:16.697 +00:00 [INF] Now listening on: https://localhost:7145
+2025-11-19 03:10:16.701 +00:00 [INF] Now listening on: http://localhost:5070
+2025-11-19 03:10:16.703 +00:00 [DBG] Loaded hosting startup assembly CityInfo.API
+2025-11-19 03:10:16.705 +00:00 [DBG] Loaded hosting startup assembly Microsoft.WebTools.ApiEndpointDiscovery
+2025-11-19 03:10:16.706 +00:00 [DBG] Loaded hosting startup assembly Microsoft.AspNetCore.Watch.BrowserRefresh
+2025-11-19 03:10:16.707 +00:00 [DBG] Loaded hosting startup assembly Microsoft.WebTools.BrowserLink.Net
+2025-11-19 03:10:16.791 +00:00 [INF] Application started. Press Ctrl+C to shut down.
+2025-11-19 03:10:16.794 +00:00 [INF] Hosting environment: Production
+2025-11-19 03:10:16.797 +00:00 [INF] Content root path: C:\Users\LENOVO\Dev\Pluralsight\CityInfo.API\CityInfo.API
+2025-11-19 03:10:16.799 +00:00 [DBG] Hosting started
+2025-11-19 03:10:37.350 +00:00 [DBG] Registered model binder providers, in the following order: ["Microsoft.AspNetCore.Mvc.ModelBinding.Binders.BinderTypeModelBinderProvider","Microsoft.AspNetCore.Mvc.ModelBinding.Binders.ServicesModelBinderProvider","Microsoft.AspNetCore.Mvc.ModelBinding.Binders.BodyModelBinderProvider","Microsoft.AspNetCore.Mvc.ModelBinding.Binders.HeaderModelBinderProvider","Microsoft.AspNetCore.Mvc.ModelBinding.Binders.FloatingPointTypeModelBinderProvider","Microsoft.AspNetCore.Mvc.ModelBinding.Binders.EnumTypeModelBinderProvider","Microsoft.AspNetCore.Mvc.ModelBinding.Binders.DateTimeModelBinderProvider","Microsoft.AspNetCore.Mvc.ModelBinding.Binders.SimpleTypeModelBinderProvider","Microsoft.AspNetCore.Mvc.ModelBinding.Binders.TryParseModelBinderProvider","Microsoft.AspNetCore.Mvc.ModelBinding.Binders.CancellationTokenModelBinderProvider","Microsoft.AspNetCore.Mvc.ModelBinding.Binders.ByteArrayModelBinderProvider","Microsoft.AspNetCore.Mvc.ModelBinding.Binders.FormFileModelBinderProvider","Microsoft.AspNetCore.Mvc.ModelBinding.Binders.FormCollectionModelBinderProvider","Microsoft.AspNetCore.Mvc.ModelBinding.Binders.KeyValuePairModelBinderProvider","Microsoft.AspNetCore.Mvc.ModelBinding.Binders.DictionaryModelBinderProvider","Microsoft.AspNetCore.Mvc.ModelBinding.Binders.ArrayModelBinderProvider","Microsoft.AspNetCore.Mvc.ModelBinding.Binders.CollectionModelBinderProvider","Microsoft.AspNetCore.Mvc.ModelBinding.Binders.ComplexObjectModelBinderProvider"]
+2025-11-19 03:10:37.565 +00:00 [DBG] Hosting starting
+2025-11-19 03:10:37.588 +00:00 [DBG] Middleware loaded
+2025-11-19 03:10:37.603 +00:00 [DBG] Middleware loaded. Script /_framework/aspnetcore-browser-refresh.js (16509 B).
+2025-11-19 03:10:37.611 +00:00 [DBG] Middleware loaded. Script /_framework/blazor-hotreload.js (799 B).
+2025-11-19 03:10:37.672 +00:00 [DBG] Middleware loaded: DOTNET_MODIFIABLE_ASSEMBLIES=debug, __ASPNETCORE_BROWSER_TOOLS=true
+2025-11-19 03:10:37.790 +00:00 [INF] Now listening on: https://localhost:7145
+2025-11-19 03:10:37.791 +00:00 [INF] Now listening on: http://localhost:5070
+2025-11-19 03:10:37.793 +00:00 [DBG] Loaded hosting startup assembly CityInfo.API
+2025-11-19 03:10:37.794 +00:00 [DBG] Loaded hosting startup assembly Microsoft.WebTools.ApiEndpointDiscovery
+2025-11-19 03:10:37.796 +00:00 [DBG] Loaded hosting startup assembly Microsoft.AspNetCore.Watch.BrowserRefresh
+2025-11-19 03:10:37.797 +00:00 [DBG] Loaded hosting startup assembly Microsoft.WebTools.BrowserLink.Net
+2025-11-19 03:10:37.850 +00:00 [INF] Application started. Press Ctrl+C to shut down.
+2025-11-19 03:10:37.852 +00:00 [INF] Hosting environment: Production
+2025-11-19 03:10:37.854 +00:00 [INF] Content root path: C:\Users\LENOVO\Dev\Pluralsight\CityInfo.API\CityInfo.API
+2025-11-19 03:10:37.858 +00:00 [DBG] Hosting started
