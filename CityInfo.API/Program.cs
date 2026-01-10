@@ -43,10 +43,20 @@ builder.Services.AddTransient<IMailService, LocalMailService>();
 builder.Services.AddTransient<IMailService, CloudMailService>();
 #endif
 builder.Services.AddSingleton<CitiesDataStore>();
-builder.Services.AddDbContext<CityInfoContext>(dbContextOptions 
-    => dbContextOptions.UseSqlite(builder.Configuration["ConnectionStrings:CityInfoDBConnectionString"]));
+var dbPath = Path.Combine(
+    builder.Environment.ContentRootPath,
+    "CityInfo.db");
+
+builder.Services.AddDbContext<CityInfoContext>(options =>
+    options.UseSqlite($"Data Source={dbPath}"));
+
+//builder.Services.AddDbContext<CityInfoContext>(dbContextOptions 
+//    => dbContextOptions.UseSqlite(builder.Configuration["ConnectionStrings:CityInfoDBConnectionString"]));
 
 builder.Services.AddScoped<ICityInfoRepository, CityInfoRepository>();
+
+builder.Services.AddAutoMapper(AppDomain.CurrentDomain.GetAssemblies());
+
 var app = builder.Build();
 
 if(!app.Environment.IsDevelopment())
